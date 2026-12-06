@@ -1,14 +1,14 @@
 # Matheus Couto
 
-*Machine Learning Engineer*
+*Senior Machine Learning Engineer*
 
-[matheusccouto@gmail.com](mailto:matheusccouto@gmail.com) · [linkedin.com/in/matheusccouto](https://www.google.com/search?q=https://linkedin.com/in/matheusccouto) · [github.com/matheusccouto](https://github.com/matheusccouto)
+[matheusccouto@gmail.com](mailto:matheusccouto@gmail.com) · [linkedin.com/in/matheusccouto](https://www.linkedin.com/in/matheusccouto) · [github.com/matheusccouto](https://github.com/matheusccouto)
 
 -----
 
 ### Professional Summary
 
-Machine Learning Engineer with 4 years of focused experience designing, building, and deploying production-grade AI systems.
+Senior Machine Learning Engineer with 5 years of focused experience designing, building, and deploying production-grade AI systems.
 
 * Specializes in Generative AI (LLMs, RAG, agents) and MLOps to drive innovation and deliver measurable business impact.
 * Proven expertise in architecting scalable data pipelines and AI solutions using Python, AWS, and Snowflake.
@@ -19,17 +19,20 @@ Machine Learning Engineer with 4 years of focused experience designing, building
 ### Skills
 
 * **Programming Languages:** Python, SQL, Bash
-* **ML Frameworks:** DataRobot, LangChain, LangGraph, AWS Bedrock, Snowflake Cortex, sci-kit-learn, pandas, numpy
+* **ML Frameworks:** DataRobot, LangChain, LangGraph, AWS Bedrock, Snowflake Cortex, FastMCP, LanceDB, scikit-learn, pandas, numpy
 * **Cloud & MLOps:** AWS (Bedrock, Lambda, S3, MWAA, Step Functions, CDK), Snowflake, Docker, GitHub Actions, CI/CD, Model Monitoring & Versioning
 * **Data Technologies:** dbt, Data Warehousing, Data Pipelines, ETL/ELT
-* **Core Concepts:** Generative AI (RAG, LLMs, Prompt Engineering, Agents, text2sql), Predictive Modeling, NLP, Time Series Analysis, AI Governance, Responsible AI
+* **Core Concepts:** Generative AI (RAG, LLMs, Prompt Engineering, Agents, MCP, Evals, text2sql), Predictive Modeling, NLP, Time Series Analysis, AI Governance, Responsible AI
 
 ---
 
 ### Work Experience
 
+**Senior Machine Learning Engineer** | **Nubank** | Rio de Janeiro, Brazil
+*March 2026 – Present*
+
 **Data Scientist** | **TechnipFMC** | Rio de Janeiro, Brazil
-*November 2021 – Present*
+*November 2021 – March 2026*
 
 * Led the development and deployment of a Retrieval Augmented Generation (RAG) chatbot using AWS, significantly enhancing information retrieval and user experience.
 * Architected and maintained robust data pipelines in Snowflake using dbt, ensuring high data quality and accessibility for critical business analytics.
